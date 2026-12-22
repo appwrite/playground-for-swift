@@ -1,4 +1,4 @@
-FROM swift:5.10.1@sha256:ffc42e399ad0cad324f68d58f65e4d5f2c22eb9df73c4dfa249e898d497254b3
+FROM swift:6.4.4@sha256:59c13ac6d7906b5e6ce9a8c2173c561ff8e21b9a0da3273a4953d880b3c89b1e
 WORKDIR /app
 COPY Package.swift Package.swift
 COPY Package.resolved Package.resolved
